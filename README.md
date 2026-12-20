@@ -2,10 +2,12 @@
 
 หน้าแจกไฟล์ติดตั้ง **`.apk`** และรายละเอียดอัปเดตอย่างเป็นทางการของแอป **ThaiPOS มือถือ**
 
-[https://img.shields.io/github/v/release/son9-desi/pos-mobile-releases?label=%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94&color=2563EB]
-[https://img.shields.io/github/downloads/son9-desi/pos-mobile-releases/total?label=%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%A3%E0%B8%A7%E0%B8%A1&color=16A34A]
-[https://img.shields.io/github/downloads/son9-desi/pos-mobile-releases/latest/total?label=%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94&color=0EA5E9]
-[https://img.shields.io/badge/Platform-Android-3DDC84]
+<p>
+  <img src="https://img.shields.io/github/v/release/son9-desi/pos-mobile-releases?label=Latest%20Version&color=2563EB" alt="Latest Version">
+  <img src="https://img.shields.io/github/downloads/son9-desi/pos-mobile-releases/total?label=Total%20Downloads&color=16A34A" alt="Total Downloads">
+  <img src="https://img.shields.io/github/downloads/son9-desi/pos-mobile-releases/latest/total?label=Latest%20Downloads&color=0EA5E9" alt="Latest Downloads">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84" alt="Platform">
+</p>
 
 > ป้ายยอดดาวน์โหลดนับรวมให้อัตโนมัติทั้ง**การกดดาวน์โหลดจากหน้าเว็บ** และ**การกดอัปเดตผ่านในแอป**
 
